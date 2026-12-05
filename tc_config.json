@@ -1,11 +1,11 @@
 ﻿[
   {
-    "id": "R",
-    "name": "查帕卡",
+    "id": "MS",
+    "name": "未命名",
     "lon_min": 100.0,
-    "lon_max": 180.0,
-    "lat_min": 0.0,
-    "lat_max": 60.0,
-    "target_hours": [12]
+    "lon_max": 120.0,
+    "lat_min": 5.0,
+    "lat_max": 25.0,
+    "target_hours": [24,48,72,96,120]
   }
 ]
