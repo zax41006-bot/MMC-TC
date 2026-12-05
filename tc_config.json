@@ -3,9 +3,9 @@
     "id": "MS",
     "name": "未命名",
     "lon_min": 100.0,
-    "lon_max": 120.0,
+    "lon_max": 125.0,
     "lat_min": 5.0,
-    "lat_max": 25.0,
+    "lat_max": 30.0,
     "target_hours": [24,48,72,96,120]
   }
 ]
